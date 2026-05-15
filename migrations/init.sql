@@ -30,9 +30,3 @@ CREATE INDEX IF NOT EXISTS idx_dept_parent_id ON departments(parent_id);
 CREATE INDEX IF NOT EXISTS idx_emp_dept_id ON employees(department_id);
 
 -- +goose StatementEnd
-
--- +goose Down
--- +goose StatementBegin
-DROP TABLE IF EXISTS employees;
-DROP TABLE IF EXISTS departments;
--- +goose StatementEnd
